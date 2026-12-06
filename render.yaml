@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: omni-music-hapytuk
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GITHUB_REPO
+        value: HapyTuk/omni-music-catalog
